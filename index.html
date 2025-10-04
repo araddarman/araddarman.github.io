@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>پرستاری در منزل</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS (Animations) -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      direction: rtl;
+      font-family: Tahoma, sans-serif;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(135deg, #007bff, #0056b3);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header img {
+      width: 90px;
+      margin-bottom: 15px;
+    }
+    .card {
+      border-radius: 15px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    footer {
+      background: #212529;
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+    /* WhatsApp Floating Button */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background: #25D366;
+      color: #fff;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      text-align: center;
+      font-size: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+    .whatsapp-float:hover {
+      background: #128C7E;
+    }
+    /* Scroll to Top */
+    #toTop {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      background: #007bff;
+      color: #fff;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      text-align: center;
+      font-size: 22px;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://via.placeholder.com/100x100?text=Logo" alt="لوگو">
+    <h1>مرکز پرستاری در منزل</h1>
+    <p>مراقبت حرفه‌ای، مطمئن و دلسوزانه برای عزیزان شما</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">🏥 پرستاری</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">درباره ما</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">خدمات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">تعرفه‌ها</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">سوالات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">گالری</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">نظرات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carousel -->
+  <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://via.placeholder.com/1200x400?text=پرستاری+در+منزل" class="d-block w-100" alt="پرستاری">
+      </div>
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/1200x400?text=مراقبت+از+سالمندان" class="d-block w-100" alt="سالمندان">
+      </div>
+      <div class="carousel-item">
+        <img src="https://via.placeholder.com/1200x400?text=خدمات+پزشکی+در+منزل" class="d-block w-100" alt="پزشکی">
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" class="container my-5" data-aos="fade-up">
+    <h2 class="text-center text-primary mb-4">درباره ما</h2>
+    <p class="text-center">
+      ما با سال‌ها تجربه در خدمات پرستاری در منزل، همراه مطمئن شما هستیم تا در محیط امن خانه عزیزانتان را مراقبت کنیم.
+      تیم ما شامل پرستاران مجرب، پزشکان متخصص و نیروهای دلسوز است.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="container my-5" data-aos="fade-up">
+    <h2 class="text-center text-primary mb-4">خدمات ما</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>پرستاری از سالمندان</h5>
+          <p>مراقبت ویژه و دلسوزانه از سالمندان در منزل شما با پرستاران حرفه‌ای.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>پرستاری بیماران</h5>
+          <p>رسیدگی کامل به بیماران پس از عمل و بیماران مزمن در محیط خانه.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>خدمات پزشکی</h5>
+          <p>تزریقات، پانسمان، ویزیت پزشک و مراقبت‌های درمانی در منزل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="bg-light py-5" data-aos="zoom-in">
+    <div class="container">
+      <h2 class="text-center text-primary mb-4">تعرفه‌ها</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card text-center p-4">
+            <h4>پکیج پایه</h4>
+            <p>از 500,000 تومان</p>
+            <ul class="list-unstyled">
+              <li>مراقبت روزانه</li>
+              <li>خدمات اولیه پزشکی</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary mt-3">سفارش</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card text-center p-4">
+            <h4>پکیج ویژه</h4>
+            <p>از 1,200,000 تومان</p>
+            <ul class="list-unstyled">
+              <li>مراقبت شبانه‌روزی</li>
+              <li>ویزیت پزشک</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary mt-3">سفارش</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card text-center p-4">
+            <h4>پکیج VIP</h4>
+            <p>از 2,000,000 تومان</p>
+            <ul class="list-unstyled">
+              <li>پرستاری کامل</li>
+              <li>پشتیبانی 24/7</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary mt-3">سفارش</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="container my-5" data-aos="fade-up">
+    <h2 class="text-center text-primary mb-4">سوالات متداول</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">آیا خدمات شما شبانه‌روزی است؟</button>
+        </h2>
+        <div id="q1" class="accordion-collapse collapse show">
+          <div class="accordion-body">بله، خدمات ما به صورت 24 ساعته و در تمام روزهای هفته ارائه می‌شود.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">آیا پرستاران شما مجوز دارند؟</button>
+        </h2>
+        <div id="q2" class="accordion-collapse collapse">
+          <div class="accordion-body">تمام پرستاران ما آموزش‌دیده و دارای مجوز رسمی هستند.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="container my-5" data-aos="zoom-in">
+    <h2 class="text-center text-primary mb-4">گالری تصاویر</h2>
+    <div class="row g-3">
+      <div class="col-md-4"><img src="https://via.placeholder.com/350x250" class="w-100 rounded"></div>
+      <div class="col-md-4"><img src="https://via.placeholder.com/350x250" class="w-100 rounded"></div>
+      <div class="col-md-4"><img src="https://via.placeholder.com/350x250" class="w-100 rounded"></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="bg-light py-5" data-aos="fade-up">
+    <div class="container">
+      <h2 class="text-center text-primary mb-4">نظرات مشتریان</h2>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner text-center">
+          <div class="carousel-item active">
+            <p>«پرستاران بسیار مهربان و با تجربه بودند. مادرم خیلی راضی بود.» – خانم احمدی</p>
+          </div>
+          <div class="carousel-item">
+            <p>«بعد از عمل جراحی، خدمات عالی دریافت کردم. خیلی ممنون.» – آقای حسینی</p>
+          </div>
+          <div class="carousel-item">
+            <p>«رفتار عالی و پشتیبانی بی‌نظیر. واقعاً قابل اعتماد هستند.» – خانم کریمی</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container my-5" data-aos="fade-up">
+    <h2 class="text-center text-primary mb-4">تماس با ما</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <h5>اطلاعات تماس</h5>
+        <p>📞 تلفن: 0912xxxxxxx</p>
+        <p>📧 ایمیل: example@email.com</p>
+        <p>🏠 آدرس: تهران، خیابان نمونه</p>
+        <iframe src="https://maps.google.com/maps?q=Tehran&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;"></iframe>
+      </div>
+      <div class="col-md-6">
+        <h5>فرم تماس سریع</h5>
+        <form>
+          <input type="text" class="form-control mb-3" placeholder="نام و نام خانوادگی" required>
+          <input type="email" class="form-control mb-3" placeholder="ایمیل" required>
+          <textarea class="form-control mb-3" rows="5" placeholder="پیام شما"></textarea>
+          <button class="btn btn-primary w-100">ارسال پیام</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 تمامی حقوق محفوظ است | پرستاری در منزل</p>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/98912xxxxxxx" class="whatsapp-float" target="_blank">💬</a>
+
+  <!-- Scroll to Top -->
+  <div id="toTop">⬆️</div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+
+    // Scroll to top
+    const toTop = document.getElementById("toTop");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        toTop.style.display = "flex";
+      } else {
+        toTop.style.display = "none";
+      }
+    };
+    toTop.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>
